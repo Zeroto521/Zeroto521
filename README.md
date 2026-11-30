@@ -23,11 +23,11 @@ Actually, I'm a data scientist with a focus on geographic data mining and operat
 <!--START_SECTION:waka-->
 
 ```txt
-Other           43 hrs 46 mins        ███████████████████▓░░░░░   78.48 %
-Cython          4 hrs 52 mins         ██▒░░░░░░░░░░░░░░░░░░░░░░   08.74 %
-JSON            2 hrs 29 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   04.46 %
-Python          1 hr 39 mins          ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.99 %
-Markdown        1 hr 29 mins          ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.68 %
+Other           42 hrs 55 mins        ████████████████████▒░░░░   81.19 %
+Cython          2 hrs 55 mins         █▒░░░░░░░░░░░░░░░░░░░░░░░   05.55 %
+JSON            2 hrs 29 mins         █▒░░░░░░░░░░░░░░░░░░░░░░░   04.71 %
+Python          1 hr 39 mins          ▓░░░░░░░░░░░░░░░░░░░░░░░░   03.15 %
+Markdown        1 hr 22 mins          ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.61 %
 ```
 
 <!--END_SECTION:waka-->
